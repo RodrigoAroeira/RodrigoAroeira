@@ -1,16 +1,18 @@
-## Hi there 👋
-
-<!--
-**RodrigoAroeira/RodrigoAroeira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+I'm an Electrical Engineer student who likes embedded programming, rust and microelectronics
+<table>
+   <tbody>
+      <tr>
+         <th align="center" width="50%">Github Stats</th>
+         <th align="center" width="50%">Most Used Languages</th>
+      </tr>
+      <tr>
+         <td>
+            <p><img align="left" height="160em" src="https://github-readme-stats.vercel.app/api?username=RodrigoAroeira&show_icons=&theme=shadow_red&include_all_commits=true&count_private=true"/></p>
+         </td>
+         <td align="center" >
+           <p>&nbsp;<img align="center" height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodrigoAroeira&layout=compact&langs_count=7&theme=shadow_red"/>
+         </td>
+      </tr>
+   </tbody>
+</table>
